@@ -1,0 +1,26 @@
+{
+  "name": "speech-translation-frontend",
+  "version": "1.0.0",
+  "description": "Vue.js frontend for Speech-to-Text & Translation App",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "vue": "^3.3.8",
+    "axios": "^1.6.2",
+    "pinia": "^2.1.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.0",
+    "vite": "^5.0.2",
+    "eslint": "^8.54.0",
+    "eslint-plugin-vue": "^9.18.1",
+    "vitest": "^0.34.6",
+    "@vue/test-utils": "^2.4.1"
+  }
+}

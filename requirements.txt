@@ -1,0 +1,25 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+openai-whisper==20231117
+torch==2.1.0
+torchaudio==2.1.0
+deep-translator==1.11.4
+pydub==0.25.1
+python-dotenv==1.0.0
+aiofiles==23.2.1
+pydantic==2.5.0
+numpy==1.24.3
+soundfile==0.12.1
+librosa==0.10.1
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.1
+
+# Code quality
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.0
